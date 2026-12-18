@@ -1,0 +1,12 @@
+﻿node_modules/
+.wxt/
+.output/
+dist/
+build/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+Safizade-Edge.zip

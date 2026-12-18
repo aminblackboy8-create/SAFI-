@@ -1,0 +1,27 @@
+{
+  "name": "safizade",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "build": "wxt build",
+    "zip": "wxt zip"
+  },
+  "dependencies": {
+    "@fontsource/estedad": "^5.2.6",
+    "@fontsource/lalezar": "^5.2.6",
+    "@fontsource/noto-naskh-arabic": "^5.2.6",
+    "@fontsource/press-start-2p": "^5.3.0",
+    "@fontsource/vazirmatn": "^5.3.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@wxt-dev/module-react": "^1.0.0",
+    "typescript": "^5.7.2",
+    "wxt": "^0.19.13"
+  }
+}
